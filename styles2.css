@@ -701,3 +701,7 @@ footer .btn-boletin {
 }
 
 footer .btn-boletin:hover { background-color: var(--blanco); color: var(--azul-noche); }
+
+/* Cursos de Platzi con enlace al certificado */
+.lista-certificados li { margin-bottom: 0.6rem; }
+.lista-certificados a { font-weight: 600; }
