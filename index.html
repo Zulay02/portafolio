@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!--==============================================================
+    METADATOS ESENCIALES
+    ==================================================================
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--SEO Básico-->
+  <title>María Zulay Núñez Varela - Mi Perfil Personal | Desarrolladora Web en formación</title>
+  <meta name="description"
+    content="Perfil personal de María Zulay Núñez Varela. Desarrolladora web en formación aprendiendo HTML, CSS y las mejores prácticas del desarrollo web moderno">
+  <meta name="keywords" content="perfil personal, desarrollador web, portafolio, HTML,CSS, desarrollo web">
+  <meta name="author" content="María Zulay Núñez Varela">
+  <meta name="robots" content="index, follow">
+
+  <!--Open Graph para Redes Sociales-->
+  <meta property="og:title" content="María Zulay Núñez Varela - Mi Perfil Personal">
+  <meta property="og:description"
+    content="Descubre mi viaje aprendiendo desarrollo web, mis proyectos y mi pasión por la tecnología.">
+  <meta property="og:image" content="https://miperfilpersonal.com/assets/images/og-preview.jpg">
+  <meta property="og:url" content="https://miperfilpersonal.com">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Mi Perfil Personal">
+
+  <!--Twitter Card-->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="María Zulay Núñez Varela - Desarrolladora web">
+  <meta name="twitter:description" content="Mi perfil personal como desarrolladora web en formación">
+  <meta name="twitter:image" content="https://miperfilpersonal.com/assets/images/twitter-card.jpg">
+  <meta name="twitter:creator" content="@maryzulynunez">
+
+  <!--URLS Canónicas-->
+  <link rel="canonical" href="https://miperfilpersonal.com/">
+  <link rel="alternate" hreflang="es" href="https://miperfilpersonal.com/es/">
+  <link rel="alternate" hreflang="en" href="https://miperfilpersonal.com/en/">
+
+  <!--Favicons-->
+  <link rel="icon" type="image/png" href="./assests/logos/Copilot_20260518_115848.png">
+  <link rel="stylesheet" href="styles2.css">
+
+</head>
+
+<body>
+  <!-- 
+  ========================================
+  HEADER PRINCIPAL
+  ========================================
+  -->
+ <!-- HEADER PRINCIPAL ======================================== -->
+<header role="banner" class="main-header">
+  <div class="header-container"> <!-- <- NUEVO CONTENEDOR MÁS PEQUEÑO -->
+    <div class="brand">
+      <a href="#inicio" aria-label="Mi Perfil Personal - Inicio">
+        <img src="./assests/logos/Copilot_20260518_115848.png" alt="Logo MNV">
+        <span class="brand-name">MNV</span>
+      </a>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#inicio" aria-current="page">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos-destacados">Proyectos</a></li>
+        <li><a href="https://familiasdepaz.com/blog/" target="_blank" rel="noopener">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <select aria-label="Seleccionar idioma">
+        <option value="es" selected>ES</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+
+  <!-- 
+  ========================================
+  CONTENIDO PRINCIPAL
+  ========================================
+  -->
+  <main>
+  <!-- Hero Section -->
+    <section id="inicio" class="hero-section" aria-labelledby="hero-titulo">
+      <div class="hero-container">
+        
+        <!-- Bloque Izquierdo: Contenido -->
+        <div class="hero-content">
+          <h1 id="hero-titulo">¡Hola! Soy María Zulay Núñez Varela</h1>
+          <p class="hero-subtitle"><strong>Teóloga · Desarrolladora Web en Formación</strong></p>
+          <p class="hero-description">
+            Estoy aprendiendo HTML y CSS para crear sitios web hermosos
+            y funcionales. Mi pasión: transformar ideas en experiencias
+            web increíbles.
+          </p>
+
+          <!-- Call to Actions -->
+          <div class="hero-actions">
+            <a href="#proyectos-destacados" class="btn-primary">Ver Mis Proyectos</a>
+            <a href="#contacto" class="btn-secondary">Contáctame</a>
+          </div>
+
+          <!-- Estadísticas Rápidas (Agrupadas) -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <data value="110">110</data>
+              <span>Cursos aprobados en Platzi</span>
+            </div>
+            <div class="stat-item">
+              <data value="2">2</data>
+              <span>Rutas completas</span>
+            </div>
+            <div class="stat-item">
+              <data value="11">11</data>
+              <span>Libros en proceso</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloque Derecho: Imagen de Perfil -->
+        <figure class="hero-figure">
+          <picture>
+            <!-- CORREGIDO: estas dos líneas buscaban fotos que no existen y por eso la foto no aparecía en pantallas grandes.
+            <source media="(min-width: 768px)" srcset="/assets/images/perfil/maría-desktop.webp" type="image/webp">
+            <source media="(min-width: 768px)" srcset="/assets/images/perfil/maría-desktop.jpg">
+            -->
+            <img src="./assests/img/mifoto.jpg"
+              alt="María Zulay Núñez Varela - Desarrolladora web en formación" width="500" height="500" loading="eager">
+          </picture>
+          <figcaption>María Zulay Núñez Varela en su espacio de trabajo</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" aria-labelledby="about-titulo">
+      <h2 id="about-titulo">Mi Viaje en el Desarrollo Web</h2>
+      <p>Me apasiona la tecnología y el diseño. Cada día descubro
+        nuevas formas de mejorar mis habilidades y crear
+        <em>mejores experiencias web</em>.
+      </p>
+
+      <blockquote>
+        <p>
+          "El buen diseño es obvio. El gran diseño es transparente.
+          Mi objetivo es crear sitios que sean ambos: bellos
+          y funcionales. "
+        </p>
+        <cite>Mi filosofía de aprendizaje</cite>
+      </blockquote>
+
+      <!-- Valores Personales -->
+      <h3>Mis valores</h3>
+      <dl>
+        <dt>Dedicación</dt>
+        <dd>Comprometida con mi aprendizaje diario</dd>
+
+        <dt>Curiosidad</dt>
+        <dd>Siempre explorando nuevas tecnologías</dd>
+
+        <dt>Comunidad</dt>
+        <dd>Aprendiendo y compartiendo con otros</dd>
+
+        <dt>Creatividad</dt>
+        <dd>Buscando soluciones innovadoras</dd>
+      </dl>
+
+      <a href="#formacion-titulo">
+        Conoce más sobre mí
+      </a>
+    </section>
+
+    <!-- Formación académica y ministerial -->
+    <section aria-labelledby="formacion-titulo">
+      <h2 id="formacion-titulo">Formación académica y ministerial</h2>
+
+      <article>
+        <h3>Licenciatura en Teología — Global University</h3>
+        <p>
+          En curso. Tesis final: ejecución del proyecto Familias de Paz en el
+          barrio Cuatro de Julio, Chinácota.
+        </p>
+      </article>
+
+      <article>
+        <h3>Teóloga Ministerial Pentecostal</h3>
+        <p>
+          Seminario Bíblico de las Asambleas de Dios, sede Cúcuta, Centro Cristiano.
+          Título conferido por el Concilio de las Asambleas de Dios de Colombia
+          el 6 de mayo de 2017.
+        </p>
+      </article>
+
+      <article>
+        <h3>Diplomado en Consejería Bíblica</h3>
+        <p>Modalidad virtual.</p>
+      </article>
+
+      <article>
+        <h3>Cruzada Estudiantil</h3>
+        <p>
+          19 años de formación y servicio: cursos de discipulado, congresos y
+          retiros espirituales, con un proceso de sanidad integral
+          (espíritu, alma y cuerpo).
+        </p>
+      </article>
+    </section>
+
+    <!-- Fundación Familias de Paz -->
+    <section aria-labelledby="fundacion-titulo">
+      <h2 id="fundacion-titulo">Fundación Familias de Paz</h2>
+      <p>
+        Soy fundadora de Familias de Paz, una fundación en proceso de constitución
+        que acompaña a los hogares con la Palabra de Dios y proyectos de vida,
+        para que las familias sean agentes de paz en la sociedad.
+      </p>
+
+      <article>
+        <h3>Camino de restauración familiar</h3>
+        <p>
+          Acompañamiento a las familias en un camino de seis pasos, con fundamento
+          bíblico, mediante el blog y las redes de la fundación.
+        </p>
+        <a href="https://familiasdepaz.com/blog/" target="_blank" rel="noopener">Visitar el blog</a>
+      </article>
+
+      <article>
+        <h3>Semillas de Paz</h3>
+        <p>
+          Grupos bíblicos en el barrio Cuatro de Julio, Chinácota, y proyecto social
+          para niños, niñas y adolescentes.
+        </p>
+      </article>
+
+      <article>
+        <h3>Nadie Envejece Solo y Vida Nueva</h3>
+        <p>
+          Proyecto con personas mayores de la urbanización Santa María, y proyecto
+          para adolescentes gestantes.
+        </p>
+      </article>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section id="proyectos-destacados" aria-labelledby="projects-titulo">
+      <h2 id="projects-titulo">Mis Proyectos de Práctica</h2>
+      <p>
+        Cada proyecto representa mi progreso aprendiendo desarrollo web.
+        Desde páginas simples hasta este portafolio completo.
+      </p>
+
+      <!-- PROYECTO REAL: Blog Familias de Paz -->
+      <article>
+        <h3>Familias de Paz — Blog de restauración familiar</h3>
+        <p>
+          Mi proyecto más importante: un blog para fortalecer el hogar como el primer
+          lugar donde se construye la reconciliación que Colombia necesita, con
+          fundamento bíblico y mirada práctica. Presenta un camino de restauración
+          en seis pasos, desde el diseño bíblico de la familia hasta el cuidado
+          de la familia extendida.
+        </p>
+
+        <h4>Lo que aprendí</h4>
+        <ul>
+          <li>Crear un sitio de varias páginas enlazadas entre sí</li>
+          <li>Aplicar una identidad visual propia: logo, colores y tipos de letra</li>
+          <li>Organizar contenido largo para que sea fácil de leer</li>
+          <li>Diseño que se adapta al celular</li>
+        </ul>
+
+        <h4>Tecnologías usadas</h4>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+
+        <a href="https://familiasdepaz.com" target="_blank" rel="noopener">
+          Visitar el blog
+        </a>
+      </article>
+
+      <!-- Proyecto: El Camino de la Salvación -->
+      <article>
+        <h3>El Camino de la Salvación — Juego bíblico educativo</h3>
+        <p>
+          Videojuego web que enseña paso a paso la historia de la redención en
+          12 niveles, desde la Creación hasta la Nueva Jerusalén, con preguntas
+          bíblicas, decisiones y versículos para memorizar.
+        </p>
+
+        <h4>Lo que aprendí</h4>
+        <ul>
+          <li>Planear un proyecto grande por niveles</li>
+          <li>Unir contenido bíblico con mecánicas de juego</li>
+          <li>Publicar un proyecto con GitHub Pages</li>
+        </ul>
+
+        <h4>Tecnologías usadas</h4>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </article>
+
+      <!-- Proyecto: Venta de Garaje Solidaria -->
+      <article>
+        <h3>Venta de Garaje Solidaria — Familias de Paz</h3>
+        <p>
+          Tienda en línea para la fundación, adaptada del proyecto Yard Sale del
+          Curso Práctico de Frontend Developer de Platzi.
+        </p>
+
+        <h4>Lo que aprendí</h4>
+        <ul>
+          <li>Maquetar una tienda con tarjetas de productos</li>
+          <li>Diseño que se adapta al celular (Mobile First)</li>
+          <li>Guardar mi código en un repositorio de GitHub</li>
+        </ul>
+
+        <h4>Tecnologías usadas</h4>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+      </article>
+
+      <!-- Proyecto: Landing pages -->
+      <article>
+        <h3>Landing pages para negocios</h3>
+        <p>
+          Páginas de presentación para oficios y negocios de Chinácota, pensadas
+          para verse bien en el celular y llevar al cliente a escribir por WhatsApp.
+        </p>
+
+        <h4>Tecnologías usadas</h4>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+
+        <a href="https://zulay02.github.io/portafolio-landing-pages" target="_blank" rel="noopener">
+          Ver mi portafolio de landing pages
+        </a>
+      </article>
+
+      <a href="https://github.com/Zulay02" target="_blank" rel="noopener">
+        Ver mis proyectos en GitHub
+      </a>
+    </section>
+
+    <!-- Habilidades Técnicas -->
+    <section id="habilidades" aria-labelledby="skills-titulo">
+      <h2 id="skills-titulo">Mis habilidades</h2>
+
+      <h3>Tecnologías que estoy aprendiendo</h3>
+      <ul>
+        <li>
+          <img src="/assets/icons/html5.svg" alt="" width="40" height="40" aria-hidden="true">
+          <span>HTML & Semántica</span>
+          <progress value="75" max="100" aria-label="75% de dominio">
+            75%
+          </progress>
+        </li>
+        <li>
+          <img src="/assets/icons/css3.svg" alt="" width="40" height="40" aria-hidden="true">
+          <span>CSS (Grid, Flexbox, Responsive)</span>
+          <progress value="60" max="100" aria-label="60% de dominio">
+            60%
+          </progress>
+        </li>
+        <li>
+          <img src="/assets/icons/javascrip.svg" alt="" width="49" height="40" aria-hidden="true">
+          <span>JavaScript (Comenzando)</span>
+          <progress value="20" max="100" aria-label="20% de dominio">
+            20%
+          </progress>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Formación en Platzi -->
+    <section aria-labelledby="platzi-titulo">
+      <h2 id="platzi-titulo">Mi formación en Platzi</h2>
+      <p>
+        Estudiante de Platzi desde 2021, con <strong>110 cursos aprobados</strong> y
+        <strong>2 rutas completas</strong>: Autoconocimiento (marzo de 2026) y
+        Salud Mental y Desarrollo Personal (mayo de 2026).
+      </p>
+      <p>
+        <a href="https://platzi.com/p/maria-zulay-nunez-varela" target="_blank" rel="noopener">
+          Ver mis certificados en Platzi
+        </a>
+      </p>
+
+      <article>
+        <h3>Desarrollo web y tecnología</h3>
+        <ul>
+          <li><strong>HTML y CSS:</strong> Curso de HTML; Curso Definitivo de HTML y CSS; Curso Práctico de HTML y CSS; Arquitecturas CSS; Animaciones con CSS; Transformaciones y Transiciones en CSS; Maquetación en CSS; CSS Grid Básico; Diseño Web con CSS Grid y Flexbox; CSS Grid Layout (profesional); Responsive Design: Maquetación Mobile First; Fundamentos de Sass; Tailwind básico.</li>
+          <li><strong>JavaScript:</strong> Fundamentos de JavaScript; Curso Básico de JavaScript; Asincronismo con JavaScript; JavaScript Engine (V8) y el Navegador; Closures y Scope; Programación Orientada a Objetos.</li>
+          <li><strong>Frontend y diseño para web:</strong> Curso Práctico de Frontend Developer (proyecto Yard Sale); Curso de Frontend Developer; Conseguir Trabajo como Frontend Developer; Introducción al Desarrollo Backend; Fundamentos de Design Systems; Sistemas de Diseño Efectivos; Diseño para Developers.</li>
+          <li><strong>Herramientas de trabajo:</strong> Git y GitHub (profesional); Terminal y Línea de Comandos; configuración del entorno de desarrollo en Windows, macOS y Linux; Flujo de Desarrollo Moderno con CodeStream.</li>
+          <li><strong>Lógica y fundamentos:</strong> Pensamiento Lógico (tres cursos); Algoritmos y Pensamiento Lógico; Historia de la Programación; Fundamentos de Ingeniería de Software; Introducción a la Web; Programación Básica; Computación e Informática básica.</li>
+          <li><strong>Sitios y blogs:</strong> Creación de Blogs con WordPress; Páginas Web con WordPress y No-code; Creación y Gestión de Blogs para Marca Personal.</li>
+          <li><strong>Inteligencia artificial:</strong> ChatGPT; Herramientas de IA para Developers; Guía de Adopción a la Inteligencia Artificial; Ética y Manejo de Datos para Data Science e IA; OpenClaw.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Habilidades blandas y desarrollo personal</h3>
+        <ul>
+          <li><strong>Inteligencia emocional:</strong> Inteligencia Emocional; Herramientas Prácticas para la Inteligencia Emocional; Entender tus Emociones Básicas; Manejo de Emociones para la Productividad; Manejo de la Frustración; Desarrollar la Empatía; Inteligencia Emocional para Líderes; Manejo de Ansiedad.</li>
+          <li><strong>Comunicación:</strong> Comunicación Asertiva para la Vida Personal y Profesional; Comunicación Efectiva; Neurociencia del Feedback; Conversaciones Difíciles con Clientes; Improvisación para la Motivación.</li>
+          <li><strong>Liderazgo y trabajo en equipo:</strong> Fundamentos de Liderazgo; Motivación para Equipos de Trabajo; Primeros Auxilios Psicológicos para Líderes; Apoyo Emocional para tu Equipo; Prevención del Burnout (personal y en la empresa); Habilidades Blandas para el Desarrollo Profesional.</li>
+          <li><strong>Productividad y organización:</strong> Gestión Efectiva del Tiempo; Cómo Dejar de Procrastinar; Organizar tu Vida con Bullet Journal; Productividad; Productividad y Organización; Crear Hábitos Positivos; Técnicas Efectivas de Estudio; Autonomía e Independencia.</li>
+          <li><strong>Crecimiento personal y bienestar:</strong> Autoconfianza; Síndrome del Impostor; Encontrar tu Propósito de Vida; Herramientas para el Crecimiento Personal; Creatividad (dos cursos); Resolución de Problemas; Meditación; Higiene del Sueño; Prevención del Bullying; Optimización del Perfil de LinkedIn.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Otras áreas</h3>
+        <ul>
+          <li><strong>Negocios y emprendimiento:</strong> comercio electrónico y dropshipping, ventas por WhatsApp, marketing digital, servicio al cliente, negocios online e ideas para emprender.</li>
+          <li><strong>Comunicación y seguridad:</strong> Introducción al Periodismo; Locución; Prevención de Riesgos Laborales.</li>
+          <li><strong>En curso:</strong> Claude Cowork, Claude Code, JavaScript desde Cero, TailwindCSS y CSS Avanzado y Responsive Design.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Obras escritas -->
+    <section aria-labelledby="libros-titulo">
+      <h2 id="libros-titulo">Obras escritas</h2>
+      <p>Autora de once libros de estudio bíblico y devocionales, en proceso de redacción:</p>
+      <article>
+        <ul>
+          <li>Cuando se rompe la maldición en una generación</li>
+          <li>¿De qué nos salvó Dios en la cruz?</li>
+          <li>El Dios de Paz</li>
+          <li>De reaccionar a responder</li>
+          <li>Hogar con Propósito</li>
+          <li>El Reino Empieza en Casa</li>
+          <li>El Monte Sinaí y el Monte Sión</li>
+          <li>Sacerdotes y Reyes del Pacto Nuevo</li>
+          <li>Tribunal Celestial</li>
+          <li>El Reino de Dios en Acción</li>
+          <li>Escuela del Nuevo Pacto</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Blog Familias de Paz -->
+    <section>
+      <h2>Mi Blog: Familias de Paz</h2>
+      <p>
+        Comparto un camino de restauración para las familias, con versículos
+        en Reina-Valera 1960 y Nueva Versión Internacional.
+      </p>
+
+      <!-- Artículo 1 -->
+      <article>
+        <span>Paso 1 del camino de restauración</span>
+        <h3>
+          <a href="https://familiasdepaz.com/familia-base-de-la-sociedad.html" target="_blank" rel="noopener">
+            Familia como base de la sociedad
+          </a>
+        </h3>
+        <p>
+          El punto de partida: el diseño bíblico de la familia como semilla
+          de toda comunidad sana.
+        </p>
+      </article>
+
+      <!-- Artículo 2 -->
+      <article>
+        <span>Paso 2 del camino de restauración</span>
+        <h3>
+          <a href="https://familiasdepaz.com/matrimonio-y-pacto.html" target="_blank" rel="noopener">
+            Matrimonio y pacto
+          </a>
+        </h3>
+        <p>
+          El matrimonio entendido como compromiso, no como contrato: un espacio
+          de crecimiento mutuo.
+        </p>
+      </article>
+
+      <!-- Artículo 3 -->
+      <article>
+        <span>Paso 3 del camino de restauración</span>
+        <h3>
+          <a href="https://familiasdepaz.com/crianza-con-proposito.html" target="_blank" rel="noopener">
+            Crianza con propósito
+          </a>
+        </h3>
+        <p>
+          Formar hijos con carácter, valores y visión de futuro, incluso en
+          medio de la adversidad.
+        </p>
+      </article>
+
+      <a href="https://familiasdepaz.com" target="_blank" rel="noopener">
+        Ver todos los artículos
+      </a>
+    </section>
+
+    <!-- Call to Action -->
+    <section aria-labelledby="cta-titulo">
+      <h2 id="cta-titulo">¿Te gustaría conectar?</h2>
+      <p>
+        Siempre estoy buscando aprender de otros desarrolladores,
+        compartir experiencias y tal vez colaborar en proyectos
+        interesantes.
+      </p>
+
+      <div>
+        <h3>Proyectos de Práctica</h3>
+        <p>¿Tienes una idea? Colaboremos y aprendamos juntos.</p>
+        <a href="mailto:maryzulynunez@gmail.com?subject=Quiero%20colaborar">Colaborar</a>
+      </div>
+
+      <div>
+        <h3>Conectemos</h3>
+        <p>¿Eres principiante también? Aprendamos juntos.</p>
+        <a href="mailto:maryzulynunez@gmail.com?subject=Quiero%20conectar">Conectar</a>
+      </div>
+
+      <div>
+        <h3>Recursos</h3>
+        <p>Compartamos recursos y tips de aprendizaje.</p>
+        <a href="mailto:maryzulynunez@gmail.com?subject=Compartir%20recursos">Compartir</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 
+    ========================================
+    FOOTER COMPLETO
+    ========================================
+    -->
+  <footer>
+    <!-- Sobre Mi Perfil Personal -->
+    <section aria-labelledby="footer-about">
+      <h2 id="footer-about">Mi Perfil Personal</h2>
+      <p>
+        Portafolio personal de María Zulay Núñez Varela.
+        Aprendiendo desarrollo web un día a la vez.
+      </p>
+
+      <!-- Newsletter -->
+      <p><strong>Recibe mis novedades</strong></p>
+      <p>Escríbeme y te aviso cuando publique nuevos proyectos y artículos.</p>
+      <a class="btn-boletin" href="mailto:maryzulynunez@gmail.com?subject=Quiero%20recibir%20tus%20novedades">
+        Quiero recibir novedades
+      </a>
+    </section>
+
+    <!-- Enlaces del Footer -->
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos-destacados">Proyectos</a></li>
+        <li><a href="https://familiasdepaz.com/blog/" target="_blank" rel="noopener">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contacto -->
+    <section id="contacto" aria-labelledby="footer-contact">
+      <h2 id="footer-contact">Contacto</h2>
+      <address>
+        <dl>
+          <dt>Email</dt>
+          <dd>
+            <a href="mailto:maryzulynunez@gmail.com">
+              maryzulynunez@gmail.com
+            </a>
+          </dd>
+
+          <dt>Linkedin</dt>
+          <dd>
+            <a href="https://www.linkedin.com/in/maria-zulay-nu%C3%B1ez-varela-4426ab29a" target="_blank" rel="noopener">
+              María Zulay Núñez Varela
+            </a>
+          </dd>
+
+          <dt>Github</dt>
+          <dd>
+            <a href="https://github.com/Zulay02" target="_blank" rel="noopener">
+              @Zulay02
+            </a>
+          </dd>
+
+          <dt>WhatsApp</dt>
+          <dd>
+            <a href="https://wa.me/573176342932" target="_blank" rel="noopener">
+              +57 317 634 2932
+            </a>
+          </dd>
+
+          <dt>Ubicación</dt>
+          <dd>Chinácota, Norte de Santander, Colombia</dd>
+        </dl>
+      </address>
+    </section>
+
+    <!-- Redes Sociales -->
+    <section aria-labelledby="footer-social">
+      <h2 id="footer-social">Sígueme</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/zulay02" target="_blank" rel="noopener"
+            aria-label="GitHub de María Zulay Núñez Varela">
+            GitHub</a>
+        </li>
+        <li>
+          <a href="https://x.com/maryzulynunez" target="_blank" rel="noopener"
+            aria-label="Twitter de María Zulay Núñez Varela">
+            Twitter
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/maria-zulay-nu%C3%B1ez-varela-4426ab29a" target="_blank" rel="noopener"
+            aria-label="LinkedIn de María Zulay Núñez Varela">
+            LinkedIn
+          </a>
+        </li>
+
+        <li>
+          <a href="https://wa.me/573176342932" target="_blank" rel="noopener"
+            aria-label="WhatsApp de Familias de Paz Colombia">
+            WhatsApp
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.instagram.com/familiasdepaz.co/" target="_blank" rel="noopener"
+            aria-label="Instagram de Familias de Paz Colombia">
+            Instagram
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.youtube.com/@FamiliasdePazColombia" target="_blank" rel="noopener"
+            aria-label="YouTube de Familias de Paz Colombia">
+            YouTube
+          </a>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- Footer Bottom -->
+    <div>
+      <p>&copy; 2026 María Zulay Núñez Varela - Mi Perfil Personal. Todos los derechos reservados.</p>
+
+
+      <p>
+        Diseñado y desarrollado por María Zulay Núñez Varela
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
