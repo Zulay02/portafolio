@@ -728,7 +728,14 @@ footer .btn-boletin:hover { background-color: var(--blanco); color: var(--azul-n
 .menu-toggle { display: none; }
 
 @media (max-width: 700px) {
-  .main-header { position: static; }
+  /* La barra de arriba queda fija para que el botón de menú siempre se vea */
+  .main-header { position: sticky; top: 0; }
+
+  /* Al saltar a una sección, el título no queda escondido debajo de la barra */
+  main > section, footer section { scroll-margin-top: 64px; }
+
+  /* Si el menú abierto es más alto que la pantalla, se puede desplazar */
+  .main-nav.abierto { max-height: calc(100vh - 60px); overflow-y: auto; }
 
   .header-container {
     justify-content: space-between;
