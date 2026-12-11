@@ -45,6 +45,8 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;   /* evita que el celular agrande la letra por su cuenta */
+  text-size-adjust: 100%;
 }
 
 body {
@@ -719,3 +721,58 @@ footer .btn-boletin:hover { background-color: var(--blanco); color: var(--azul-n
 /* Cursos de Platzi con enlace al certificado */
 .lista-certificados li { margin-bottom: 0.6rem; }
 .lista-certificados a { font-weight: 600; }
+
+/* ---------------------------------------------------------
+   12. BOTÓN DE MENÚ PARA CELULAR
+   --------------------------------------------------------- */
+.menu-toggle { display: none; }
+
+@media (max-width: 700px) {
+  .main-header { position: static; }
+
+  .header-container {
+    justify-content: space-between;
+    padding: 0.6rem 1rem;
+  }
+
+  .brand img { height: 34px; width: 68px; }
+  .brand-name { font-size: 1.2rem; }
+
+  .menu-toggle {
+    display: inline-block;
+    padding: 0.45rem 1rem;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--azul-noche);
+    background-color: var(--ambar);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  /* El menú queda escondido hasta que se toca el botón */
+  .main-nav { display: none; width: 100%; }
+  .main-nav.abierto { display: block; }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 0.4rem 0;
+  }
+
+  .main-nav a {
+    padding: 0.6rem 0.4rem;
+    font-size: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0;
+  }
+
+  .header-actions { display: none; }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+  }
+}

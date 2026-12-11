@@ -40,7 +40,7 @@
 
   <!--Favicons-->
   <link rel="icon" type="image/png" href="./assests/logos/Copilot_20260518_115848.png">
-  <link rel="stylesheet" href="styles2.css">
+  <link rel="stylesheet" href="styles2.css?v=5">
 
 </head>
 
@@ -60,7 +60,11 @@
       </a>
     </div>
 
-    <nav class="main-nav">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+      ☰ Menú
+    </button>
+
+    <nav class="main-nav" id="menu-principal" aria-label="Menú principal">
       <ul>
         <li><a href="#inicio" aria-current="page">Inicio</a></li>
         <li><a href="#sobre-mi">Sobre mí</a></li>
@@ -703,6 +707,25 @@
       </p>
     </div>
   </footer>
+  <!-- Menú del celular: abre y cierra la lista de secciones -->
+  <script>
+    const botonMenu = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('menu-principal');
+
+    function cerrarMenu() {
+      menu.classList.remove('abierto');
+      botonMenu.setAttribute('aria-expanded', 'false');
+      botonMenu.textContent = '☰ Menú';
+    }
+
+    botonMenu.addEventListener('click', () => {
+      const abierto = menu.classList.toggle('abierto');
+      botonMenu.setAttribute('aria-expanded', abierto);
+      botonMenu.textContent = abierto ? '✕ Cerrar' : '☰ Menú';
+    });
+
+    menu.querySelectorAll('a').forEach((enlace) => enlace.addEventListener('click', cerrarMenu));
+  </script>
 </body>
 
 </html>
